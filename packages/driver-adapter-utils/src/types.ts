@@ -187,6 +187,12 @@ export type MappedError =
       code: number
       message: string
     }
+  | {
+      kind: 'couchbase'
+      code: number
+      message: string
+      context?: string
+    }
 
 export type ConnectionInfo = {
   schemaName?: string
@@ -194,7 +200,7 @@ export type ConnectionInfo = {
   supportsRelationJoins: boolean
 }
 
-export type Provider = 'mysql' | 'postgres' | 'sqlite' | 'sqlserver'
+export type Provider = 'mysql' | 'postgres' | 'sqlite' | 'sqlserver' | 'couchbase'
 
 // Current list of official Prisma adapters
 // This list might get outdated over time.
@@ -208,6 +214,7 @@ const officialPrismaAdapters = [
   '@prisma/adapter-pg',
   '@prisma/adapter-mssql',
   '@prisma/adapter-mariadb',
+  '@prisma/adapter-couchbase',
 ] as const
 
 export type OfficialDriverAdapterName = (typeof officialPrismaAdapters)[number]

@@ -3,6 +3,7 @@
  */
 export type SchemaProvider =
   | 'cockroachdb'
+  | 'couchbase'
   | 'mongodb'
   | 'mysql'
   | 'postgres'

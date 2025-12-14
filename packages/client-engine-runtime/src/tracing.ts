@@ -34,6 +34,7 @@ export function providerToOtelSystem(provider: SchemaProvider): string {
     case 'sqlite':
     case 'cockroachdb':
     case 'mongodb':
+    case 'couchbase':
       return provider
     default:
       assertNever(provider, `Unknown provider: ${provider}`)
