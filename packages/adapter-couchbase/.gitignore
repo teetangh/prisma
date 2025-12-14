@@ -1,0 +1,9 @@
+# Environment variables (contains credentials)
+.env
+
+# Build output
+dist/
+declaration/
+
+# Node modules (managed by pnpm workspace)
+node_modules/

@@ -17,6 +17,7 @@ export const allProviders = {
   mongodb: true,
   cockroachdb: true,
   sqlserver: true,
+  couchbase: true,
   d1: true,
 } satisfies Record<SupportedProviders, true>
 

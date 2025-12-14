@@ -1,0 +1,52 @@
+{
+  "name": "@prisma/adapter-couchbase",
+  "version": "0.0.0",
+  "description": "Prisma's driver adapter for Couchbase (SQL++)",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/prisma/prisma.git",
+    "directory": "packages/adapter-couchbase"
+  },
+  "scripts": {
+    "dev": "DEV=true tsx helpers/build.ts",
+    "build": "tsx helpers/build.ts",
+    "test": "vitest run"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "prisma",
+    "couchbase",
+    "sql++",
+    "n1ql",
+    "driver-adapter"
+  ],
+  "author": "Prisma",
+  "license": "Apache-2.0",
+  "sideEffects": false,
+  "dependencies": {
+    "@prisma/driver-adapter-utils": "workspace:*",
+    "couchbase": "^4.4.4"
+  },
+  "devDependencies": {
+    "@prisma/debug": "workspace:*",
+    "dotenv": "^16.3.1"
+  }
+}
